@@ -26,3 +26,7 @@ Fully responsive design for all devices
 Clean and modern UI/UX
 
 Smooth scroll and animation effects
+
+Interface Overview-
+![Purrfect - A pet adoption website Preview](https://github.com/Kanchandhote015/Purrfect---Animal-adoption-website/blob/main/Animal%20adopt%20website.png)
+
